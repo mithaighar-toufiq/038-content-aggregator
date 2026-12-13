@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>#038 Content Aggregator — Intermediate</title>
+<link rel="stylesheet" href="style.css"></head><body>
+<header class="masthead">
+<svg class="logo" viewBox="0 0 64 64" aria-label="Newspaper logo"><rect x="8" y="10" width="40" height="46" fill="#fffdf6" stroke="#1c1a16" stroke-width="3"/><path d="M48 18h8v34a6 6 0 0 1-6 6" fill="none" stroke="#1c1a16" stroke-width="3"/><rect x="14" y="16" width="28" height="8" fill="#a33b1f"/><path d="M14 30h28M14 37h28M14 44h18" stroke="#1c1a16" stroke-width="3"/></svg>
+<h1>#038 The Daily Aggregate <span class="badge">Intermediate</span></h1>
+<p class="dateline">Content Aggregator · Sample Edition · All feeds embedded locally</p>
+</header>
+<main>
+<div class="note"><strong>Sample feeds:</strong> the 18 articles below are embedded sample content written for this demo, labelled by fictional source. This page does not fetch RSS or any website — a real aggregator would poll feeds server-side. Bookmarks and read-state are stored only in your browser.</div>
+<div class="toolbar" id="cats" role="group" aria-label="Category filter"></div>
+<div class="toolbar">
+<input id="q" type="search" placeholder="Search headlines and summaries…" aria-label="Search articles">
+<select id="sort" aria-label="Sort"><option value="new">Newest first</option><option value="old">Oldest first</option><option value="read">Quickest read</option><option value="source">Source A–Z</option></select>
+<button class="chip" id="onlyBm" aria-pressed="false">Bookmarks only</button>
+</div>
+<p class="stats" id="stats"></p>
+<section class="grid" id="grid"></section>
+<div id="empty"></div>
+</main>
+<dialog id="reader"><p class="kicker" id="rKick"></p><h2 id="rTitle" style="font-size:28px;line-height:1.2"></h2>
+<p class="meta" id="rMeta"></p><p id="rBody"></p>
+<p class="meta">Sample article body — in a real aggregator this would link to the publisher's page.</p>
+<button class="bm" id="rClose">Close</button></dialog>
+<footer>Built by MITHAIGHAR TOUFIQ</footer>
+<script src="script.js"></script></body></html>

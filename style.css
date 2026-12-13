@@ -1,0 +1,26 @@
+
+*{box-sizing:border-box}body{margin:0;font-family:'Palatino Linotype',Palatino,Georgia,serif;background:#f7f5ef;color:#1c1a16}
+.masthead{text-align:center;padding:26px 5vw 16px;border-bottom:4px double #1c1a16}
+.logo{width:48px;height:48px}.masthead h1{margin:4px 0;font-size:clamp(26px,5vw,44px);letter-spacing:1px}
+.badge{background:#1c1a16;color:#f7f5ef;padding:3px 10px;font:700 11px Arial;letter-spacing:2px;vertical-align:middle}
+.dateline{font:12px Arial;letter-spacing:2px;text-transform:uppercase;color:#6d675c}
+main{max-width:1080px;margin:0 auto;padding:20px 18px 44px}
+.note{background:#fff7dd;border:1px solid #d9c26a;padding:11px 15px;font:14px/1.55 Arial;margin-bottom:16px}
+.toolbar{display:flex;gap:9px;flex-wrap:wrap;align-items:center;border-top:1px solid #1c1a16;border-bottom:1px solid #1c1a16;padding:12px 0}
+.chip{border:1.5px solid #1c1a16;background:transparent;padding:7px 15px;border-radius:20px;cursor:pointer;font:700 13px Arial}
+.chip.on{background:#1c1a16;color:#f7f5ef}
+input[type=search],select{padding:9px 12px;border:1.5px solid #1c1a16;border-radius:20px;font-size:14px;background:#fff}
+.toolbar input{flex:1;min-width:170px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:0;margin-top:6px}
+article{padding:20px;border-bottom:1px solid #cfc9ba;border-right:1px solid #cfc9ba;background:transparent}
+article h2{margin:7px 0 8px;font-size:21px;line-height:1.25}
+.kicker{font:700 11px Arial;letter-spacing:2px;text-transform:uppercase;color:#a33b1f}
+.meta{font:12px Arial;color:#6d675c}article p{line-height:1.6;color:#3d392f}
+.bm{border:1.5px solid #1c1a16;background:#fff;padding:7px 13px;border-radius:4px;cursor:pointer;font:700 13px Arial}
+.bm.on{background:#a33b1f;border-color:#a33b1f;color:#fff}
+.read{border:0;background:none;color:#a33b1f;font:700 14px Arial;cursor:pointer;padding:7px 4px}
+.empty{border:2px dashed #b5ae9c;padding:40px;text-align:center;color:#6d675c;font-family:Arial;margin-top:20px}
+dialog{max-width:640px;width:92vw;border:2px solid #1c1a16;padding:28px;background:#fffdf6}
+dialog::backdrop{background:rgba(20,18,12,.55)}dialog p{line-height:1.75}
+.stats{font:13px Arial;color:#6d675c;margin:12px 0 0}
+footer{text-align:center;padding:24px;border-top:4px double #1c1a16;font:14px Arial;color:#6d675c}
